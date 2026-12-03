@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <!-- Original artwork for this site: a bay at dusk with a flight path across it. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#071a22"/><stop offset=".45" stop-color="#17464b"/>
+      <stop offset=".75" stop-color="#b8734a"/><stop offset="1" stop-color="#f2ad57"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7d6a50"/><stop offset=".25" stop-color="#2c4f50"/>
+      <stop offset="1" stop-color="#081416"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#ffe0a3" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#ffb35c" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1600" height="620" fill="url(#sky)"/>
+  <circle cx="1090" cy="585" r="330" fill="url(#glow)"/>
+  <circle cx="1090" cy="585" r="46" fill="#ffe9bd"/>
+  <path d="M0 520 130 452 220 490 372 366 470 446 560 398 690 500 830 530 980 566 1180 548 1300 470 1392 512 1500 420 1600 478V640H0Z" fill="#2b5657"/>
+  <path d="M372 366 470 446 560 398 690 500 600 470 548 486 470 470 420 500Z" fill="#3d6a66"/>
+  <path d="M0 566 170 510 330 552 470 530 640 590 820 612H0Z" fill="#123a3d"/>
+  <path d="M1600 540 1450 520 1330 570 1190 596 1120 612H1600Z" fill="#123a3d"/>
+  <rect y="608" width="1600" height="392" fill="url(#sea)"/>
+  <path d="M0 742C190 690 320 716 470 760S760 838 900 852 1330 800 1600 716V1000H0Z" fill="#07191b"/>
+  <g fill="#ffc75e">
+    <circle cx="96" cy="756" r="3"/><circle cx="150" cy="748" r="2"/><circle cx="212" cy="762" r="3"/>
+    <circle cx="268" cy="752" r="2"/><circle cx="330" cy="776" r="3"/><circle cx="402" cy="782" r="2"/>
+    <circle cx="470" cy="806" r="3"/><circle cx="548" cy="822" r="2"/><circle cx="1180" cy="846" r="3"/>
+    <circle cx="1262" cy="826" r="2"/><circle cx="1338" cy="812" r="3"/><circle cx="1422" cy="792" r="2"/>
+    <circle cx="1500" cy="776" r="3"/><circle cx="1560" cy="758" r="2"/>
+  </g>
+  <path d="M150 560C420 250 1060 190 1440 372" fill="none" stroke="#ffe0a3" stroke-opacity=".5" stroke-width="2" stroke-dasharray="3 12" stroke-linecap="round"/>
+  <path d="M1462 384l-34-5-18 12-7-3 9-15-24-18 7-5 30 9 17-12 8 2-9 16 24 14Z" fill="#fff1d2"/>
+</svg>

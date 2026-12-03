@@ -1,0 +1,520 @@
+[
+ {
+  "id": "imac-24-inch-m6-16gb-512gb",
+  "family": "imac-24-inch-m6",
+  "base": "MH184",
+  "name": "iMac 24-inch M6",
+  "title": [
+   "16GB",
+   "512GB"
+  ],
+  "category": "desktop",
+  "option": "16GB / 512GB",
+  "spec": "12-core CPU, 12-core GPU, 16GB, 512GB"
+ },
+ {
+  "id": "imac-24-inch-m6-24gb-512gb",
+  "family": "imac-24-inch-m6",
+  "base": "MH164",
+  "name": "iMac 24-inch M6",
+  "title": [
+   "24GB",
+   "512GB"
+  ],
+  "category": "desktop",
+  "option": "24GB / 512GB",
+  "spec": "12-core CPU, 12-core GPU, 24GB, 512GB"
+ },
+ {
+  "id": "imac-24-inch-m6-16gb-256gb-12-core-cpu",
+  "family": "imac-24-inch-m6",
+  "base": "MH1D4",
+  "name": "iMac 24-inch M6",
+  "title": [
+   "16GB",
+   "256GB"
+  ],
+  "category": "desktop",
+  "option": "16GB / 256GB, 12-core CPU",
+  "spec": "12-core CPU, 12-core GPU, 16GB, 256GB"
+ },
+ {
+  "id": "imac-24-inch-m6-16gb-256gb-10-core-cpu",
+  "family": "imac-24-inch-m6",
+  "base": "MH084",
+  "name": "iMac 24-inch M6",
+  "title": [
+   "16GB",
+   "256GB"
+  ],
+  "category": "desktop",
+  "option": "16GB / 256GB, 10-core CPU",
+  "spec": "10-core CPU, 10-core GPU, 16GB, 256GB"
+ },
+ {
+  "id": "imac-24-inch-m6-16gb-256gb-nano-texture-glass",
+  "family": "imac-24-inch-m6",
+  "base": "MH2U4",
+  "name": "iMac 24-inch M6",
+  "title": [
+   "16GB",
+   "256GB"
+  ],
+  "category": "desktop",
+  "option": "16GB / 256GB, nano-texture glass",
+  "spec": "12-core CPU, 12-core GPU, 16GB, 256GB, nano-texture glass"
+ },
+ {
+  "id": "macbook-air-13-inch-m5-16gb-1tb",
+  "family": "macbook-air-13-inch-m5",
+  "base": "MDHC4",
+  "name": "MacBook Air 13-inch M5",
+  "title": [
+   "16GB",
+   "1TB"
+  ],
+  "category": "laptop",
+  "option": "16GB / 1TB",
+  "spec": "10-core CPU, 10-core GPU, 16GB, 1TB"
+ },
+ {
+  "id": "macbook-air-15-inch-m5-24gb-512gb",
+  "family": "macbook-air-15-inch-m5",
+  "base": "MGPC4",
+  "name": "MacBook Air 15-inch M5",
+  "title": [
+   "24GB",
+   "512GB"
+  ],
+  "category": "laptop",
+  "option": "24GB / 512GB",
+  "spec": "10-core CPU, 10-core GPU, 24GB, 512GB"
+ },
+ {
+  "id": "macbook-air-15-inch-m5-24gb-1tb",
+  "family": "macbook-air-15-inch-m5",
+  "base": "MDVF4",
+  "name": "MacBook Air 15-inch M5",
+  "title": [
+   "24GB",
+   "1TB"
+  ],
+  "category": "laptop",
+  "option": "24GB / 1TB",
+  "spec": "10-core CPU, 10-core GPU, 24GB, 1TB"
+ },
+ {
+  "id": "macbook-air-13-inch-m5-24gb-512gb",
+  "family": "macbook-air-13-inch-m5",
+  "base": "MGP94",
+  "name": "MacBook Air 13-inch M5",
+  "title": [
+   "24GB",
+   "512GB"
+  ],
+  "category": "laptop",
+  "option": "24GB / 512GB",
+  "spec": "10-core CPU, 10-core GPU, 24GB, 512GB"
+ },
+ {
+  "id": "macbook-air-15-inch-m5-16gb-1tb",
+  "family": "macbook-air-15-inch-m5",
+  "base": "MDVK4",
+  "name": "MacBook Air 15-inch M5",
+  "title": [
+   "16GB",
+   "1TB"
+  ],
+  "category": "laptop",
+  "option": "16GB / 1TB",
+  "spec": "10-core CPU, 10-core GPU, 16GB, 1TB"
+ },
+ {
+  "id": "macbook-air-15-inch-m5-16gb-512gb",
+  "family": "macbook-air-15-inch-m5",
+  "base": "MDV94",
+  "name": "MacBook Air 15-inch M5",
+  "title": [
+   "16GB",
+   "512GB"
+  ],
+  "category": "laptop",
+  "option": "16GB / 512GB",
+  "spec": "10-core CPU, 10-core GPU, 16GB, 512GB"
+ },
+ {
+  "id": "macbook-air-13-inch-m5-16gb-512gb",
+  "family": "macbook-air-13-inch-m5",
+  "base": "MDH74",
+  "name": "MacBook Air 13-inch M5",
+  "title": [
+   "16GB",
+   "512GB"
+  ],
+  "category": "laptop",
+  "option": "16GB / 512GB",
+  "spec": "10-core CPU, 8-core GPU, 16GB, 512GB"
+ },
+ {
+  "id": "macbook-air-13-inch-m5-24gb-1tb",
+  "family": "macbook-air-13-inch-m5",
+  "base": "MDHG4",
+  "name": "MacBook Air 13-inch M5",
+  "title": [
+   "24GB",
+   "1TB"
+  ],
+  "category": "laptop",
+  "option": "24GB / 1TB",
+  "spec": "10-core CPU, 10-core GPU, 24GB, 1TB"
+ },
+ {
+  "id": "macbook-neo-256gb",
+  "family": "macbook-neo",
+  "base": "MHFH4",
+  "name": "MacBook Neo",
+  "title": [
+   "256GB"
+  ],
+  "category": "laptop",
+  "option": "256GB",
+  "spec": "256GB"
+ },
+ {
+  "id": "macbook-neo-512gb",
+  "family": "macbook-neo",
+  "base": "MHFG4",
+  "name": "MacBook Neo",
+  "title": [
+   "512GB"
+  ],
+  "category": "laptop",
+  "option": "512GB",
+  "spec": "512GB"
+ },
+ {
+  "id": "macbook-pro-14-inch-m5-max-36gb-2tb",
+  "family": "macbook-pro-14-inch-m5-max",
+  "base": "MGDU4",
+  "name": "MacBook Pro 14-inch M5 Max",
+  "title": [
+   "36GB",
+   "2TB"
+  ],
+  "category": "laptop",
+  "option": "36GB / 2TB",
+  "spec": "18-core CPU, 32-core GPU, 36GB, 2TB"
+ },
+ {
+  "id": "macbook-pro-14-inch-m6-32gb-1tb",
+  "family": "macbook-pro-14-inch-m6",
+  "base": "MHWV4",
+  "name": "MacBook Pro 14-inch M6",
+  "title": [
+   "32GB",
+   "1TB"
+  ],
+  "category": "laptop",
+  "option": "32GB / 1TB",
+  "spec": "12-core CPU, 12-core GPU, 32GB, 1TB"
+ },
+ {
+  "id": "macbook-pro-14-inch-m5-pro-24gb-1tb",
+  "family": "macbook-pro-14-inch-m5-pro",
+  "base": "MGDN4",
+  "name": "MacBook Pro 14-inch M5 Pro",
+  "title": [
+   "24GB",
+   "1TB"
+  ],
+  "category": "laptop",
+  "option": "24GB / 1TB",
+  "spec": "15-core CPU, 16-core GPU, 24GB, 1TB"
+ },
+ {
+  "id": "macbook-pro-16-inch-m5-max-36gb-2tb",
+  "family": "macbook-pro-16-inch-m5-max",
+  "base": "MGE74",
+  "name": "MacBook Pro 16-inch M5 Max",
+  "title": [
+   "36GB",
+   "2TB"
+  ],
+  "category": "laptop",
+  "option": "36GB / 2TB",
+  "spec": "18-core CPU, 32-core GPU, 36GB, 2TB"
+ },
+ {
+  "id": "macbook-pro-14-inch-m6-16gb-1tb-nano-texture-glass",
+  "family": "macbook-pro-14-inch-m6",
+  "base": "MJ2C4",
+  "name": "MacBook Pro 14-inch M6",
+  "title": [
+   "16GB",
+   "1TB"
+  ],
+  "category": "laptop",
+  "option": "16GB / 1TB, nano-texture glass",
+  "spec": "12-core CPU, 12-core GPU, 16GB, 1TB, nano-texture glass"
+ },
+ {
+  "id": "macbook-pro-14-inch-m6-16gb-1tb",
+  "family": "macbook-pro-14-inch-m6",
+  "base": "MHWT4",
+  "name": "MacBook Pro 14-inch M6",
+  "title": [
+   "16GB",
+   "1TB"
+  ],
+  "category": "laptop",
+  "option": "16GB / 1TB",
+  "spec": "12-core CPU, 12-core GPU, 16GB, 1TB"
+ },
+ {
+  "id": "macbook-pro-16-inch-m5-pro-24gb-1tb",
+  "family": "macbook-pro-16-inch-m5-pro",
+  "base": "MGE44",
+  "name": "MacBook Pro 16-inch M5 Pro",
+  "title": [
+   "24GB",
+   "1TB"
+  ],
+  "category": "laptop",
+  "option": "24GB / 1TB",
+  "spec": "18-core CPU, 20-core GPU, 24GB, 1TB"
+ },
+ {
+  "id": "macbook-pro-14-inch-m6-24gb-1tb",
+  "family": "macbook-pro-14-inch-m6",
+  "base": "MHWX4",
+  "name": "MacBook Pro 14-inch M6",
+  "title": [
+   "24GB",
+   "1TB"
+  ],
+  "category": "laptop",
+  "option": "24GB / 1TB",
+  "spec": "12-core CPU, 12-core GPU, 24GB, 1TB"
+ },
+ {
+  "id": "macbook-pro-proled-14-inch-m5-pro-24gb-1tb-nano-texture-glass",
+  "family": "macbook-pro-proled-14-inch-m5-pro",
+  "base": "MJ9X4",
+  "name": "MacBook Pro PROLED 14-inch M5 Pro",
+  "title": [
+   "24GB",
+   "1TB"
+  ],
+  "category": "laptop",
+  "option": "24GB / 1TB, nano-texture glass",
+  "spec": "15-core CPU, 16-core GPU, 24GB, 1TB, nano-texture glass"
+ },
+ {
+  "id": "macbook-pro-proled-16-inch-m5-pro-48gb-1tb",
+  "family": "macbook-pro-proled-16-inch-m5-pro",
+  "base": "MMFA4",
+  "name": "MacBook Pro PROLED 16-inch M5 Pro",
+  "title": [
+   "48GB",
+   "1TB"
+  ],
+  "category": "laptop",
+  "option": "48GB / 1TB",
+  "spec": "18-core CPU, 20-core GPU, 48GB, 1TB"
+ },
+ {
+  "id": "macbook-pro-proled-16-inch-m5-max-36gb-2tb",
+  "family": "macbook-pro-proled-16-inch-m5-max",
+  "base": "MJ2X4",
+  "name": "MacBook Pro PROLED 16-inch M5 Max",
+  "title": [
+   "36GB",
+   "2TB"
+  ],
+  "category": "laptop",
+  "option": "36GB / 2TB",
+  "spec": "18-core CPU, 32-core GPU, 36GB, 2TB"
+ },
+ {
+  "id": "macbook-pro-proled-14-inch-m5-pro-48gb-1tb",
+  "family": "macbook-pro-proled-14-inch-m5-pro",
+  "base": "MMF64",
+  "name": "MacBook Pro PROLED 14-inch M5 Pro",
+  "title": [
+   "48GB",
+   "1TB"
+  ],
+  "category": "laptop",
+  "option": "48GB / 1TB",
+  "spec": "18-core CPU, 20-core GPU, 48GB, 1TB"
+ },
+ {
+  "id": "macbook-pro-proled-16-inch-m5-pro-24gb-1tb",
+  "family": "macbook-pro-proled-16-inch-m5-pro",
+  "base": "MJ304",
+  "name": "MacBook Pro PROLED 16-inch M5 Pro",
+  "title": [
+   "24GB",
+   "1TB"
+  ],
+  "category": "laptop",
+  "option": "24GB / 1TB",
+  "spec": "18-core CPU, 20-core GPU, 24GB, 1TB"
+ },
+ {
+  "id": "macbook-pro-proled-14-inch-m5-pro-24gb-1tb",
+  "family": "macbook-pro-proled-14-inch-m5-pro",
+  "base": "MJ2K4",
+  "name": "MacBook Pro PROLED 14-inch M5 Pro",
+  "title": [
+   "24GB",
+   "1TB"
+  ],
+  "category": "laptop",
+  "option": "24GB / 1TB",
+  "spec": "15-core CPU, 16-core GPU, 24GB, 1TB"
+ },
+ {
+  "id": "macbook-pro-proled-16-inch-m5-max-48gb-2tb",
+  "family": "macbook-pro-proled-16-inch-m5-max",
+  "base": "MJ2Y4",
+  "name": "MacBook Pro PROLED 16-inch M5 Max",
+  "title": [
+   "48GB",
+   "2TB"
+  ],
+  "category": "laptop",
+  "option": "48GB / 2TB",
+  "spec": "18-core CPU, 40-core GPU, 48GB, 2TB"
+ },
+ {
+  "id": "macbook-pro-proled-14-inch-m5-max-36gb-2tb",
+  "family": "macbook-pro-proled-14-inch-m5-max",
+  "base": "MJ2J4",
+  "name": "MacBook Pro PROLED 14-inch M5 Max",
+  "title": [
+   "36GB",
+   "2TB"
+  ],
+  "category": "laptop",
+  "option": "36GB / 2TB",
+  "spec": "18-core CPU, 32-core GPU, 36GB, 2TB"
+ },
+ {
+  "id": "mac-mini-m6-24gb-512gb",
+  "family": "mac-mini-m6",
+  "base": "MHQM4",
+  "name": "Mac mini M6",
+  "title": [
+   "24GB",
+   "512GB"
+  ],
+  "category": "desktop",
+  "option": "24GB / 512GB",
+  "spec": "12-core CPU, 12-core GPU, 24GB, 512GB"
+ },
+ {
+  "id": "mac-mini-m6-16gb-512gb",
+  "family": "mac-mini-m6",
+  "base": "MHQL4",
+  "name": "Mac mini M6",
+  "title": [
+   "16GB",
+   "512GB"
+  ],
+  "category": "desktop",
+  "option": "16GB / 512GB",
+  "spec": "12-core CPU, 12-core GPU, 16GB, 512GB"
+ },
+ {
+  "id": "mac-mini-m6-16gb-256gb",
+  "family": "mac-mini-m6",
+  "base": "MHQK4",
+  "name": "Mac mini M6",
+  "title": [
+   "16GB",
+   "256GB"
+  ],
+  "category": "desktop",
+  "option": "16GB / 256GB",
+  "spec": "12-core CPU, 12-core GPU, 16GB, 256GB"
+ },
+ {
+  "id": "mac-mini-m6-32gb-1tb",
+  "family": "mac-mini-m6",
+  "base": "MHQV4",
+  "name": "Mac mini M6",
+  "title": [
+   "32GB",
+   "1TB"
+  ],
+  "category": "desktop",
+  "option": "32GB / 1TB",
+  "spec": "12-core CPU, 12-core GPU, 32GB, 1TB"
+ },
+ {
+  "id": "mac-mini-m5-pro-64gb-1tb",
+  "family": "mac-mini-m5-pro",
+  "base": "MHQU4",
+  "name": "Mac mini M5 Pro",
+  "title": [
+   "64GB",
+   "1TB"
+  ],
+  "category": "desktop",
+  "option": "64GB / 1TB",
+  "spec": "18-core CPU, 20-core GPU, 64GB, 1TB"
+ },
+ {
+  "id": "mac-mini-m5-pro-24gb-512gb",
+  "family": "mac-mini-m5-pro",
+  "base": "MHQN4",
+  "name": "Mac mini M5 Pro",
+  "title": [
+   "24GB",
+   "512GB"
+  ],
+  "category": "desktop",
+  "option": "24GB / 512GB",
+  "spec": "15-core CPU, 16-core GPU, 24GB, 512GB"
+ },
+ {
+  "id": "mac-studio-m5-max-64gb-1tb",
+  "family": "mac-studio-m5-max",
+  "base": "MHQJ4",
+  "name": "Mac Studio M5 Max",
+  "title": [
+   "64GB",
+   "1TB"
+  ],
+  "category": "desktop",
+  "option": "64GB / 1TB",
+  "spec": "18-core CPU, 40-core GPU, 64GB, 1TB"
+ },
+ {
+  "id": "mac-studio-m5-max-36gb-512gb",
+  "family": "mac-studio-m5-max",
+  "base": "MHL64",
+  "name": "Mac Studio M5 Max",
+  "title": [
+   "36GB",
+   "512GB"
+  ],
+  "category": "desktop",
+  "option": "36GB / 512GB",
+  "spec": "18-core CPU, 32-core GPU, 36GB, 512GB"
+ },
+ {
+  "id": "mac-studio-m5-ultra-96gb-1tb",
+  "family": "mac-studio-m5-ultra",
+  "base": "MHL74",
+  "name": "Mac Studio M5 Ultra",
+  "title": [
+   "96GB",
+   "1TB"
+  ],
+  "category": "desktop",
+  "option": "96GB / 1TB",
+  "spec": "30-core CPU, 64-core GPU, 96GB, 1TB"
+ }
+]

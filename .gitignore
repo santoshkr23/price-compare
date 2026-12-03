@@ -1,0 +1,17 @@
+# Dependencies (none yet, but keep them out if added later)
+node_modules/
+
+# Secrets and local settings
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary files, such as a price update that stopped halfway
+*.tmp
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

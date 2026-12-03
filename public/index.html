@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CarryHome: Apple and DJI prices across Asia and Dubai</title>
+  <meta name="description" content="Compare Apple and DJI prices in Japan, Indonesia, China, Malaysia, Dubai, Thailand, Vietnam, India and the US, with estimated savings for travelers from India and the US.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23123f3a'/%3E%3Cpath d='M8 20h16M18 12l6 8-6 5' stroke='%23ffb627' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#compare">Skip to prices</a>
+  <header class="site-bar">
+    <a class="brand" href="./">CarryHome</a>
+    <div class="controls">
+      <label><span>Show prices in</span>
+        <select id="currency"></select>
+      </label>
+      <label><span>Where do you live?</span>
+        <select id="home">
+          <option value="in">India</option>
+          <option value="us">United States</option>
+          <option value="none">Another country</option>
+        </select>
+      </label>
+    </div>
+  </header>
+  <nav class="product-bar" id="product-bar" aria-label="This product"></nav>
+
+  <main>
+    <section class="hero" id="overview">
+      <div class="hero-copy" id="hero" aria-live="polite"><p>Loading prices…</p></div>
+      <div class="picker" id="picker">
+        <div class="picker-tools">
+          <div class="tabs" id="brands" role="group" aria-label="Product type"></div>
+          <label class="search"><span>Find a product</span>
+            <input type="search" id="search" placeholder="MacBook Pro, iPad 256GB, Osmo" autocomplete="off">
+          </label>
+        </div>
+        <div id="products" class="products" role="group" aria-label="Choose a product"></div>
+      </div>
+    </section>
+    <div id="detail"></div>
+  </main>
+
+  <footer>
+    <p id="updated"></p>
+    <p>Check the final price, stock, warranty and model with the shop before you pay. Tourist tax refunds are not included.</p>
+    <p>Independent price comparison. Not connected with or endorsed by Apple, DJI or any shop shown.
+      <a href="https://www.exchangerate-api.com" rel="noopener noreferrer" target="_blank">Rates By Exchange Rate API</a></p>
+  </footer>
+  <noscript>This site needs JavaScript to show prices.</noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
