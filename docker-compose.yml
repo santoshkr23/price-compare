@@ -1,0 +1,30 @@
+# Runs the site and the daily price updater.
+#   docker compose up -d --build
+# The site is then at http://SERVER-ADDRESS:8080. Set PORT to use another port, for example PORT=80.
+services:
+  web:
+    build:
+      context: .
+      target: web
+    ports:
+      - "${PORT:-8080}:80"
+    volumes:
+      # The first start copies the prices from the image into this volume.
+      - prices:/usr/share/nginx/html/data
+    restart: unless-stopped
+
+  updater:
+    build:
+      context: .
+      target: updater
+    environment:
+      # Hours between updates. Prices stop counting after 72 hours.
+      UPDATE_HOURS: "${UPDATE_HOURS:-24}"
+    volumes:
+      - prices:/app/public/data
+    depends_on:
+      - web
+    restart: unless-stopped
+
+volumes:
+  prices:

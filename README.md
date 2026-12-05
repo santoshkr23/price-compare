@@ -124,3 +124,34 @@ Rules: [US Customs](https://www.cbp.gov/travel/us-citizens/know-before-you-go/wh
 Rules: [Baggage Rules 2026](https://www.indiabudget.gov.in/doc/cen/cus1426.pdf),
 [drone import ban](https://www.nishithdesai.com/default.aspx?id=5320). Review them regularly.
 Exchange rates: [Exchange Rate API](https://www.exchangerate-api.com). Keep the credit link on the site.
+
+## Run with Docker (for example on a Hostinger VPS)
+
+`docker-compose.yml` runs two containers that share the prices file:
+
+| Container | What it does |
+|---|---|
+| `web` | Serves the site with nginx on port 8080 (set `PORT` to change it) |
+| `updater` | Runs `scripts/schedule.mjs`, which updates prices every 24 hours (set `UPDATE_HOURS`, minimum 6) |
+
+On a server with Docker:
+
+```bash
+git clone https://github.com/santoshkr23/price-compare.git
+cd price-compare
+docker compose up -d --build
+docker compose logs -f updater   # watch an update
+```
+
+Hostinger: in hPanel, open the VPS, then Docker Manager, and deploy this repository's
+`docker-compose.yml`. The repository is private, so Hostinger needs access to it. Point your domain
+at the VPS and add HTTPS (for example with a reverse proxy) before sharing the address.
+
+- On the first start, the prices in the image are copied into the `prices` volume. Later updates are
+  kept in that volume, so rebuilding the containers doesn't lose them.
+- If prices are older than `UPDATE_HOURS` when the updater starts, it updates straight away. After a
+  failed update it tries again in 6 hours, and the last prices stay on the site.
+- Shops are more likely to block requests from a data center. The updater won't work around blocks,
+  so check the logs after the first update.
+- The site is public once it's online. Check the exchange rate provider's terms and each shop's terms
+  first.
