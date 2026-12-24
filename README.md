@@ -75,6 +75,9 @@ its Apple and DJI items as sold out online, so its prices are shown but never us
 - Watch prices are with the cheapest band. Hermes watches, accessories and refurbished items are left out.
 - Apple has no online store in Indonesia, so most added models have no price there.
 
+- Some countries sell a Mac version only built to order. Its price is used when Apple's page shows the same memory
+  and storage, and the site says "Built to order". Vietnam's two such MacBook Air pages are in `VN_CUSTOM`.
+
 ## DJI models
 
 - `scripts/dji-ranges.mjs` lists the drones and cameras. DJI's official stores in Japan, China, Malaysia

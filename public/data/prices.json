@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T17:38:38.046Z",
+ "generatedAt": "2026-12-24T18:17:10.768Z",
  "ratesUpdated": "Thu, 24 Dec 2026 00:02:31 +0000",
  "rates": {
   "INR": 1,
@@ -12001,6 +12001,19 @@
    "brand": "Apple",
    "offers": [
     {
+     "key": "in:Apple Store",
+     "country": "in",
+     "store": "Apple Store",
+     "official": true,
+     "code": null,
+     "price": 173900,
+     "currency": "INR",
+     "inStock": null,
+     "url": "https://www.apple.com/in/shop/buy-mac/macbook-air/13-inch-sky-blue-m5-chip-10-core-cpu-10-core-gpu-24gb-memory-512gb-storage",
+     "custom": true,
+     "checkedAt": "2026-12-24T18:15:55.697Z"
+    },
+    {
      "key": "jp:Apple Store",
      "country": "jp",
      "store": "Apple Store",
@@ -12010,7 +12023,7 @@
      "currency": "JPY",
      "inStock": null,
      "url": "https://www.apple.com/jp/shop/buy-mac/macbook-air/13%E3%82%A4%E3%83%B3%E3%83%81-%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%96%E3%83%AB%E3%83%BC-m5-%E3%83%81%E3%83%83%E3%83%97-10%E3%82%B3%E3%82%A2cpu-10%E3%82%B3%E3%82%A2gpu-24gb-%E3%81%AE%E3%83%A1%E3%83%A2%E3%83%AA-512gb-%E3%81%AE%E3%82%B9%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B8",
-     "checkedAt": "2026-12-24T17:18:10.986Z"
+     "checkedAt": "2026-12-24T18:15:58.251Z"
     },
     {
      "key": "cn:Apple Store",
@@ -12022,7 +12035,7 @@
      "currency": "CNY",
      "inStock": null,
      "url": "https://www.apple.com.cn/shop/buy-mac/macbook-air/13-inch-sky-blue-m5-chip-10-core-cpu-10-core-gpu-24gb-memory-512gb-storage",
-     "checkedAt": "2026-12-24T17:18:14.471Z"
+     "checkedAt": "2026-12-24T18:16:01.970Z"
     },
     {
      "key": "my:Apple Store",
@@ -12034,7 +12047,7 @@
      "currency": "MYR",
      "inStock": null,
      "url": "https://www.apple.com/my/shop/buy-mac/macbook-air/13-inch-sky-blue-m5-chip-10-core-cpu-10-core-gpu-24gb-memory-512gb-storage",
-     "checkedAt": "2026-12-24T17:18:19.644Z"
+     "checkedAt": "2026-12-24T18:16:03.781Z"
     },
     {
      "key": "ae:Apple Store",
@@ -12046,7 +12059,33 @@
      "currency": "AED",
      "inStock": null,
      "url": "https://www.apple.com/ae/shop/buy-mac/macbook-air/13-inch-sky-blue-m5-chip-10-core-cpu-10-core-gpu-24gb-memory-512gb-storage",
-     "checkedAt": "2026-12-24T17:18:22.868Z"
+     "checkedAt": "2026-12-24T18:16:06.403Z"
+    },
+    {
+     "key": "th:Apple Store",
+     "country": "th",
+     "store": "Apple Store",
+     "official": true,
+     "code": null,
+     "price": 51900,
+     "currency": "THB",
+     "inStock": null,
+     "url": "https://www.apple.com/th/shop/buy-mac/macbook-air/13-%E0%B8%99%E0%B8%B4%E0%B9%89%E0%B8%A7-%E0%B8%AA%E0%B8%81%E0%B8%B2%E0%B8%A2%E0%B8%9A%E0%B8%A5%E0%B8%B9-%E0%B8%8A%E0%B8%B4%E0%B8%9B-m5-cpu-%E0%B9%81%E0%B8%9A%E0%B8%9A-10-core-gpu-%E0%B9%81%E0%B8%9A%E0%B8%9A-10-core-%E0%B8%AB%E0%B8%99%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%88%E0%B8%B3-24gb-%E0%B8%9E%E0%B8%B7%E0%B9%89%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%81%E0%B9%87%E0%B8%9A%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5-512gb",
+     "custom": true,
+     "checkedAt": "2026-12-24T18:16:09.106Z"
+    },
+    {
+     "key": "vn:Apple Store",
+     "country": "vn",
+     "store": "Apple Store",
+     "official": true,
+     "code": null,
+     "price": 41499000,
+     "currency": "VND",
+     "inStock": null,
+     "url": "https://www.apple.com/vn/shop/buy-mac/macbook-air/13-inch-%C3%A1nh-sao-m5-chip-cpu-10-l%C3%B5i-gpu-10-l%C3%B5i-24gb-b%E1%BB%99-nh%E1%BB%9B-512gb-dung-l%C6%B0%E1%BB%A3ng-l%C6%B0u-tr%E1%BB%AF",
+     "custom": true,
+     "checkedAt": "2026-12-24T18:16:10.959Z"
     },
     {
      "key": "us:Apple Store",
@@ -12058,7 +12097,7 @@
      "currency": "USD",
      "inStock": null,
      "url": "https://www.apple.com/shop/buy-mac/macbook-air/13-inch-sky-blue-m5-chip-10-core-cpu-10-core-gpu-24gb-memory-512gb-storage",
-     "checkedAt": "2026-12-24T17:18:32.008Z"
+     "checkedAt": "2026-12-24T18:16:12.234Z"
     }
    ],
    "choices": {
@@ -13111,6 +13150,19 @@
    "brand": "Apple",
    "offers": [
     {
+     "key": "in:Apple Store",
+     "country": "in",
+     "store": "Apple Store",
+     "official": true,
+     "code": null,
+     "price": 203900,
+     "currency": "INR",
+     "inStock": null,
+     "url": "https://www.apple.com/in/shop/buy-mac/macbook-air/15-inch-starlight-m5-chip-10-core-cpu-10-core-gpu-24gb-memory-512gb-storage",
+     "custom": true,
+     "checkedAt": "2026-12-24T18:16:55.651Z"
+    },
+    {
      "key": "jp:Apple Store",
      "country": "jp",
      "store": "Apple Store",
@@ -13120,7 +13172,7 @@
      "currency": "JPY",
      "inStock": null,
      "url": "https://www.apple.com/jp/shop/buy-mac/macbook-air/15%E3%82%A4%E3%83%B3%E3%83%81-%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%88-m5-%E3%83%81%E3%83%83%E3%83%97-10%E3%82%B3%E3%82%A2cpu-10%E3%82%B3%E3%82%A2gpu-24gb-%E3%81%AE%E3%83%A1%E3%83%A2%E3%83%AA-512gb-%E3%81%AE%E3%82%B9%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B8",
-     "checkedAt": "2026-12-24T17:17:27.115Z"
+     "checkedAt": "2026-12-24T18:16:56.634Z"
     },
     {
      "key": "cn:Apple Store",
@@ -13132,7 +13184,7 @@
      "currency": "CNY",
      "inStock": null,
      "url": "https://www.apple.com.cn/shop/buy-mac/macbook-air/15-inch-starlight-m5-chip-10-core-cpu-10-core-gpu-24gb-memory-512gb-storage",
-     "checkedAt": "2026-12-24T17:17:29.005Z"
+     "checkedAt": "2026-12-24T18:17:00.615Z"
     },
     {
      "key": "my:Apple Store",
@@ -13144,7 +13196,7 @@
      "currency": "MYR",
      "inStock": null,
      "url": "https://www.apple.com/my/shop/buy-mac/macbook-air/15-inch-starlight-m5-chip-10-core-cpu-10-core-gpu-24gb-memory-512gb-storage",
-     "checkedAt": "2026-12-24T17:17:31.430Z"
+     "checkedAt": "2026-12-24T18:17:03.949Z"
     },
     {
      "key": "ae:Apple Store",
@@ -13156,7 +13208,33 @@
      "currency": "AED",
      "inStock": null,
      "url": "https://www.apple.com/ae/shop/buy-mac/macbook-air/15-inch-starlight-m5-chip-10-core-cpu-10-core-gpu-24gb-memory-512gb-storage",
-     "checkedAt": "2026-12-24T17:17:33.570Z"
+     "checkedAt": "2026-12-24T18:17:06.561Z"
+    },
+    {
+     "key": "th:Apple Store",
+     "country": "th",
+     "store": "Apple Store",
+     "official": true,
+     "code": null,
+     "price": 61900,
+     "currency": "THB",
+     "inStock": null,
+     "url": "https://www.apple.com/th/shop/buy-mac/macbook-air/15-%E0%B8%99%E0%B8%B4%E0%B9%89%E0%B8%A7-%E0%B8%AA%E0%B8%95%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B9%84%E0%B8%A5%E0%B8%97%E0%B9%8C-%E0%B8%8A%E0%B8%B4%E0%B8%9B-m5-cpu-%E0%B9%81%E0%B8%9A%E0%B8%9A-10-core-gpu-%E0%B9%81%E0%B8%9A%E0%B8%9A-10-core-%E0%B8%AB%E0%B8%99%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%88%E0%B8%B3-24gb-%E0%B8%9E%E0%B8%B7%E0%B9%89%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%81%E0%B9%87%E0%B8%9A%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5-512gb",
+     "custom": true,
+     "checkedAt": "2026-12-24T18:17:08.148Z"
+    },
+    {
+     "key": "vn:Apple Store",
+     "country": "vn",
+     "store": "Apple Store",
+     "official": true,
+     "code": null,
+     "price": 47499000,
+     "currency": "VND",
+     "inStock": null,
+     "url": "https://www.apple.com/vn/shop/buy-mac/macbook-air/15-inch-%C3%A1nh-sao-m5-chip-cpu-10-l%C3%B5i-gpu-10-l%C3%B5i-24gb-b%E1%BB%99-nh%E1%BB%9B-512gb-dung-l%C6%B0%E1%BB%A3ng-l%C6%B0u-tr%E1%BB%AF",
+     "custom": true,
+     "checkedAt": "2026-12-24T18:17:09.731Z"
     },
     {
      "key": "us:Apple Store",
@@ -13168,7 +13246,7 @@
      "currency": "USD",
      "inStock": null,
      "url": "https://www.apple.com/shop/buy-mac/macbook-air/15-inch-starlight-m5-chip-10-core-cpu-10-core-gpu-24gb-memory-512gb-storage",
-     "checkedAt": "2026-12-24T17:17:39.479Z"
+     "checkedAt": "2026-12-24T18:17:10.763Z"
     }
    ],
    "choices": {
@@ -21594,6 +21672,10 @@
    "spec": "Fly More Combo (DJI RC-N3)",
    "barcode": "6941565989925",
    "range": "dji:dji-air-3s",
+   "choices": {
+    "Combo": "Fly More Combo",
+    "Controller": "DJI RC-N3"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -21667,11 +21749,7 @@
      "url": "https://www.bigcamera.co.th/dji-air-3s",
      "checkedAt": "2026-12-24T17:38:38.034Z"
     }
-   ],
-   "choices": {
-    "Combo": "Fly More Combo",
-    "Controller": "DJI RC-N3"
-   }
+   ]
   },
   {
    "id": "dji-air-3s-fly-more-combo-dji-rc-2",
@@ -21683,6 +21761,10 @@
    "spec": "Fly More Combo (DJI RC 2)",
    "barcode": "6941565989932",
    "range": "dji:dji-air-3s",
+   "choices": {
+    "Combo": "Fly More Combo",
+    "Controller": "DJI RC 2"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -21756,11 +21838,7 @@
      "url": "https://www.bigcamera.co.th/dji-air-3s",
      "checkedAt": "2026-12-24T17:38:38.034Z"
     }
-   ],
-   "choices": {
-    "Combo": "Fly More Combo",
-    "Controller": "DJI RC 2"
-   }
+   ]
   },
   {
    "id": "dji-mini-5-pro-standard",
@@ -21871,6 +21949,9 @@
    "spec": "Fly More Combo (DJI RC-N3)",
    "barcode": "6937224123090",
    "range": "dji:dji-mini-5-pro",
+   "choices": {
+    "Combo": "Fly More Combo (DJI RC-N3)"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -21944,10 +22025,7 @@
      "url": "https://www.bigcamera.co.th/dji-mini-5-pro",
      "checkedAt": "2026-12-24T17:38:38.031Z"
     }
-   ],
-   "choices": {
-    "Combo": "Fly More Combo (DJI RC-N3)"
-   }
+   ]
   },
   {
    "id": "dji-mini-5-pro-fly-more-combo-dji-rc-2",
@@ -21959,6 +22037,9 @@
    "spec": "Fly More Combo (DJI RC 2)",
    "barcode": "6937224123212",
    "range": "dji:dji-mini-5-pro",
+   "choices": {
+    "Combo": "Fly More Combo (DJI RC 2)"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -22032,10 +22113,7 @@
      "url": "https://www.bigcamera.co.th/dji-mini-5-pro",
      "checkedAt": "2026-12-24T17:38:38.031Z"
     }
-   ],
-   "choices": {
-    "Combo": "Fly More Combo (DJI RC 2)"
-   }
+   ]
   },
   {
    "id": "dji-mini-5-pro-fly-more-combo-plus-dji-rc-2",
@@ -22233,6 +22311,9 @@
    "spec": "Fly More Combo (DJI RC 2)",
    "barcode": "6937224109940",
    "range": "dji:dji-mavic-4-pro",
+   "choices": {
+    "Combo": "Fly More Combo (DJI RC 2)"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -22294,10 +22375,7 @@
      "url": "https://www.bigcamera.co.th/dji-mavic-4-pro",
      "checkedAt": "2026-12-24T17:38:38.032Z"
     }
-   ],
-   "choices": {
-    "Combo": "Fly More Combo (DJI RC 2)"
-   }
+   ]
   },
   {
    "id": "dji-mavic-4-pro-512gb-creator-combo-dji-rc-pro-2",
@@ -22309,6 +22387,9 @@
    "spec": "512GB Creator Combo (DJI RC Pro 2)",
    "barcode": "6937224110014",
    "range": "dji:dji-mavic-4-pro",
+   "choices": {
+    "Combo": "512GB Creator Combo (DJI RC Pro 2)"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -22370,10 +22451,7 @@
      "url": "https://www.bigcamera.co.th/dji-mavic-4-pro",
      "checkedAt": "2026-12-24T17:38:38.033Z"
     }
-   ],
-   "choices": {
-    "Combo": "512GB Creator Combo (DJI RC Pro 2)"
-   }
+   ]
   },
   {
    "id": "dji-avata-360-drone-only",
@@ -22385,6 +22463,9 @@
    "spec": "Drone Only",
    "barcode": "6937224137516",
    "range": "dji:dji-avata-360",
+   "choices": {
+    "Combo": "Drone Only"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -22410,10 +22491,7 @@
      "url": "https://store.dji.com/cn/product/dji-avata-360?set_region=CN",
      "checkedAt": "2026-12-24T17:38:38.030Z"
     }
-   ],
-   "choices": {
-    "Combo": "Drone Only"
-   }
+   ]
   },
   {
    "id": "dji-avata-360-standard-dji-rc-2",
@@ -22524,6 +22602,9 @@
    "spec": "Fly More Combo (DJI RC 2)",
    "barcode": "6937224137622",
    "range": "dji:dji-avata-360",
+   "choices": {
+    "Combo": "Fly More Combo (DJI RC 2)"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -22585,10 +22666,7 @@
      "url": "https://www.urbanrepublic.com.my/products/dji-avata-360?variant=47269543903415",
      "checkedAt": "2026-12-24T17:38:38.030Z"
     }
-   ],
-   "choices": {
-    "Combo": "Fly More Combo (DJI RC 2)"
-   }
+   ]
   },
   {
    "id": "dji-avata-360-motion-fly-more-combo-dji-goggles-n3",
@@ -22600,6 +22678,9 @@
    "spec": "Motion Fly More Combo (DJI Goggles N3)",
    "barcode": "6937224137639",
    "range": "dji:dji-avata-360",
+   "choices": {
+    "Combo": "Motion Fly More Combo (DJI Goggles N3)"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -22661,10 +22742,7 @@
      "url": "https://www.urbanrepublic.com.my/products/dji-avata-360?variant=47269543936183",
      "checkedAt": "2026-12-24T17:38:38.030Z"
     }
-   ],
-   "choices": {
-    "Combo": "Motion Fly More Combo (DJI Goggles N3)"
-   }
+   ]
   },
   {
    "id": "dji-flip-no-rc-two-batteries",
@@ -22676,6 +22754,9 @@
    "spec": "No RC & Two Batteries",
    "barcode": "6937224137592",
    "range": "dji:dji-flip",
+   "choices": {
+    "Combo": "No RC & Two Batteries"
+   },
    "offers": [
     {
      "key": "cn:DJI Store",
@@ -22701,10 +22782,7 @@
      "url": "https://djistore-malaysia.com/products/dji-flip?variant=46392850546851",
      "checkedAt": "2026-12-24T17:38:38.034Z"
     }
-   ],
-   "choices": {
-    "Combo": "No RC & Two Batteries"
-   }
+   ]
   },
   {
    "id": "dji-flip-standard",
@@ -22965,6 +23043,9 @@
    "spec": "Drone Only",
    "barcode": "6937224131767",
    "range": "dji:dji-neo-2",
+   "choices": {
+    "Combo": "Drone Only"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -23050,10 +23131,7 @@
      "url": "https://www.bigcamera.co.th/dji-neo-2",
      "checkedAt": "2026-12-24T17:38:38.031Z"
     }
-   ],
-   "choices": {
-    "Combo": "Drone Only"
-   }
+   ]
   },
   {
    "id": "dji-neo-2-fly-more-combo-drone-only",
@@ -23065,6 +23143,9 @@
    "spec": "Fly More Combo (Drone Only)",
    "barcode": "6937224131736",
    "range": "dji:dji-neo-2",
+   "choices": {
+    "Combo": "Fly More Combo (Drone Only)"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -23126,10 +23207,7 @@
      "url": "https://www.urbanrepublic.com.my/products/dji-neo-2?variant=45439182307511",
      "checkedAt": "2026-12-24T17:38:38.031Z"
     }
-   ],
-   "choices": {
-    "Combo": "Fly More Combo (Drone Only)"
-   }
+   ]
   },
   {
    "id": "dji-neo-2-fly-more-combo",
@@ -23141,6 +23219,9 @@
    "spec": "Fly More Combo",
    "barcode": "6937224131774",
    "range": "dji:dji-neo-2",
+   "choices": {
+    "Combo": "Fly More Combo"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -23226,10 +23307,7 @@
      "url": "https://www.bigcamera.co.th/dji-neo-2",
      "checkedAt": "2026-12-24T17:38:38.032Z"
     }
-   ],
-   "choices": {
-    "Combo": "Fly More Combo"
-   }
+   ]
   },
   {
    "id": "dji-neo-2-motion-fly-more-combo",
@@ -23340,6 +23418,9 @@
    "spec": "Drone Only",
    "barcode": "6941565988362",
    "range": "dji:dji-neo",
+   "choices": {
+    "Combo": "Drone Only"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -23389,10 +23470,7 @@
      "url": "https://djistore-thailand.com/products/dji-neo?variant=46942074405113",
      "checkedAt": "2026-12-24T17:38:38.034Z"
     }
-   ],
-   "choices": {
-    "Combo": "Drone Only"
-   }
+   ]
   },
   {
    "id": "dji-neo-combo",
@@ -23404,6 +23482,9 @@
    "spec": "Combo",
    "barcode": "6937224137585",
    "range": "dji:dji-neo",
+   "choices": {
+    "Combo": "Combo"
+   },
    "offers": [
     {
      "key": "my:DJI Store Malaysia",
@@ -23417,10 +23498,7 @@
      "url": "https://djistore-malaysia.com/products/dji-neo?variant=46799782117539",
      "checkedAt": "2026-12-24T17:38:38.034Z"
     }
-   ],
-   "choices": {
-    "Combo": "Combo"
-   }
+   ]
   },
   {
    "id": "dji-neo-fly-more-combo",
@@ -23630,6 +23708,9 @@
    "spec": "Standard",
    "barcode": "6937224142749",
    "range": "dji:dji-lito-x1",
+   "choices": {
+    "Combo": "Standard"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -23715,10 +23796,7 @@
      "url": "https://www.bigcamera.co.th/dji-lito-x1",
      "checkedAt": "2026-12-24T17:38:38.028Z"
     }
-   ],
-   "choices": {
-    "Combo": "Standard"
-   }
+   ]
   },
   {
    "id": "dji-lito-x1-fly-more-combo-dji-rc-n3",
@@ -23730,6 +23808,9 @@
    "spec": "Fly More Combo (DJI RC-N3)",
    "barcode": "6937224140714",
    "range": "dji:dji-lito-x1",
+   "choices": {
+    "Combo": "Fly More Combo (DJI RC-N3)"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -23815,10 +23896,7 @@
      "url": "https://www.bigcamera.co.th/dji-lito-x1",
      "checkedAt": "2026-12-24T17:38:38.028Z"
     }
-   ],
-   "choices": {
-    "Combo": "Fly More Combo (DJI RC-N3)"
-   }
+   ]
   },
   {
    "id": "dji-lito-x1-fly-more-combo-dji-rc-2",
@@ -23830,6 +23908,9 @@
    "spec": "Fly More Combo (DJI RC 2)",
    "barcode": "6937224142701",
    "range": "dji:dji-lito-x1",
+   "choices": {
+    "Combo": "Fly More Combo (DJI RC 2)"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -23915,10 +23996,7 @@
      "url": "https://www.bigcamera.co.th/dji-lito-x1",
      "checkedAt": "2026-12-24T17:38:38.029Z"
     }
-   ],
-   "choices": {
-    "Combo": "Fly More Combo (DJI RC 2)"
-   }
+   ]
   },
   {
    "id": "dji-lito-x1-fly-more-combo-plus-dji-rc-2",
@@ -23930,6 +24008,9 @@
    "spec": "Fly More Combo Plus (DJI RC 2)",
    "barcode": "6937224142756",
    "range": "dji:dji-lito-x1",
+   "choices": {
+    "Combo": "Fly More Combo Plus (DJI RC 2)"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -24015,10 +24096,7 @@
      "url": "https://www.bigcamera.co.th/dji-lito-x1",
      "checkedAt": "2026-12-24T17:38:38.029Z"
     }
-   ],
-   "choices": {
-    "Combo": "Fly More Combo Plus (DJI RC 2)"
-   }
+   ]
   },
   {
    "id": "dji-lito-1-standard",
@@ -24030,6 +24108,9 @@
    "spec": "Standard",
    "barcode": "6937224146877",
    "range": "dji:dji-lito-1",
+   "choices": {
+    "Combo": "Standard"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -24115,10 +24196,7 @@
      "url": "https://www.bigcamera.co.th/dji-lito-1",
      "checkedAt": "2026-12-24T17:38:38.029Z"
     }
-   ],
-   "choices": {
-    "Combo": "Standard"
-   }
+   ]
   },
   {
    "id": "dji-lito-1-fly-more-combo-dji-rc-n3",
@@ -24130,6 +24208,9 @@
    "spec": "Fly More Combo (DJI RC-N3)",
    "barcode": "6937224146839",
    "range": "dji:dji-lito-1",
+   "choices": {
+    "Combo": "Fly More Combo (DJI RC-N3)"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -24215,10 +24296,7 @@
      "url": "https://www.bigcamera.co.th/dji-lito-1",
      "checkedAt": "2026-12-24T17:38:38.030Z"
     }
-   ],
-   "choices": {
-    "Combo": "Fly More Combo (DJI RC-N3)"
-   }
+   ]
   },
   {
    "id": "dji-avata-2-drone-only",
@@ -24230,6 +24308,9 @@
    "spec": "Drone Only",
    "barcode": "6941565980090",
    "range": "dji:dji-avata-2",
+   "choices": {
+    "Combo": "Drone Only"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -24279,10 +24360,7 @@
      "url": "https://www.bigcamera.co.th/dji-avata-2",
      "checkedAt": "2026-12-24T17:38:38.035Z"
     }
-   ],
-   "choices": {
-    "Combo": "Drone Only"
-   }
+   ]
   },
   {
    "id": "dji-avata-2-fly-smart-combo-single-battery",
@@ -24294,6 +24372,9 @@
    "spec": "Fly Smart Combo (Single Battery)",
    "barcode": "6937224115712",
    "range": "dji:dji-avata-2",
+   "choices": {
+    "Combo": "Fly Smart Combo (Single Battery)"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -24343,10 +24424,7 @@
      "url": "https://directd.com.my/products/dji-avata-2?variant=53859927457903",
      "checkedAt": "2026-12-24T17:38:38.034Z"
     }
-   ],
-   "choices": {
-    "Combo": "Fly Smart Combo (Single Battery)"
-   }
+   ]
   },
   {
    "id": "dji-avata-2-fly-smart-combo-three-batteries",
@@ -24358,6 +24436,9 @@
    "spec": "Fly Smart Combo (Three Batteries)",
    "barcode": "6937224115729",
    "range": "dji:dji-avata-2",
+   "choices": {
+    "Combo": "Fly Smart Combo (Three Batteries)"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -24407,10 +24488,7 @@
      "url": "https://directd.com.my/products/dji-avata-2?variant=53859927490671",
      "checkedAt": "2026-12-24T17:38:38.035Z"
     }
-   ],
-   "choices": {
-    "Combo": "Fly Smart Combo (Three Batteries)"
-   }
+   ]
   },
   {
    "id": "dji-avata-2-fly-more-combo-single-battery",
@@ -24422,6 +24500,9 @@
    "spec": "Fly More Combo (Single Battery)",
    "barcode": "6941565980083",
    "range": "dji:dji-avata-2",
+   "choices": {
+    "Combo": "Fly More Combo (Single Battery)"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -24495,10 +24576,7 @@
      "url": "https://www.bigcamera.co.th/dji-avata-2",
      "checkedAt": "2026-12-24T17:38:38.035Z"
     }
-   ],
-   "choices": {
-    "Combo": "Fly More Combo (Single Battery)"
-   }
+   ]
   },
   {
    "id": "dji-avata-2-fly-more-combo-three-batteries",
@@ -24510,6 +24588,9 @@
    "spec": "Fly More Combo (Three Batteries)",
    "barcode": "6941565980120",
    "range": "dji:dji-avata-2",
+   "choices": {
+    "Combo": "Fly More Combo (Three Batteries)"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -24583,10 +24664,7 @@
      "url": "https://www.bigcamera.co.th/dji-avata-2",
      "checkedAt": "2026-12-24T17:38:38.035Z"
     }
-   ],
-   "choices": {
-    "Combo": "Fly More Combo (Three Batteries)"
-   }
+   ]
   },
   {
    "id": "dji-mini-4-pro-standard",
@@ -24598,6 +24676,9 @@
    "spec": "Standard",
    "barcode": "6941565969019",
    "range": "dji:dji-mini-4-pro",
+   "choices": {
+    "Combo": "Standard"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -24635,10 +24716,7 @@
      "url": "https://djistore-thailand.com/products/dji-mini-4-pro?variant=46942038196473",
      "checkedAt": "2026-12-24T17:38:38.035Z"
     }
-   ],
-   "choices": {
-    "Combo": "Standard"
-   }
+   ]
   },
   {
    "id": "dji-mini-4-pro-standard-dji-rc-2",
@@ -24650,6 +24728,9 @@
    "spec": "Standard (DJI RC 2)",
    "barcode": "6941565969040",
    "range": "dji:dji-mini-4-pro",
+   "choices": {
+    "Combo": "Standard (DJI RC 2)"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -24687,10 +24768,7 @@
      "url": "https://djistore-thailand.com/products/dji-mini-4-pro?variant=46942038229241",
      "checkedAt": "2026-12-24T17:38:38.036Z"
     }
-   ],
-   "choices": {
-    "Combo": "Standard (DJI RC 2)"
-   }
+   ]
   },
   {
    "id": "dji-mini-4-pro-fly-more-combo-dji-rc-2",
@@ -24702,6 +24780,9 @@
    "spec": "Fly More Combo (DJI RC 2)",
    "barcode": "6941565969101",
    "range": "dji:dji-mini-4-pro",
+   "choices": {
+    "Combo": "Fly More Combo (DJI RC 2)"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -24739,10 +24820,7 @@
      "url": "https://djistore-thailand.com/products/dji-mini-4-pro?variant=46942038262009",
      "checkedAt": "2026-12-24T17:38:38.036Z"
     }
-   ],
-   "choices": {
-    "Combo": "Fly More Combo (DJI RC 2)"
-   }
+   ]
   },
   {
    "id": "dji-mini-4-pro-fly-more-combo-plus-dji-rc-2",
@@ -24754,6 +24832,9 @@
    "spec": "Fly More Combo Plus (DJI RC 2)",
    "barcode": "6941565969002",
    "range": "dji:dji-mini-4-pro",
+   "choices": {
+    "Combo": "Fly More Combo Plus (DJI RC 2)"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -24791,10 +24872,7 @@
      "url": "https://djistore-thailand.com/products/dji-mini-4-pro?variant=46942038294777",
      "checkedAt": "2026-12-24T17:38:38.036Z"
     }
-   ],
-   "choices": {
-    "Combo": "Fly More Combo Plus (DJI RC 2)"
-   }
+   ]
   },
   {
    "id": "dji-mini-4k-standard",
@@ -24806,6 +24884,9 @@
    "spec": "Standard",
    "barcode": "6941565980328",
    "range": "dji:dji-mini-4k",
+   "choices": {
+    "Combo": "Standard"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -24867,10 +24948,7 @@
      "url": "https://www.bigcamera.co.th/dji-mini-4k",
      "checkedAt": "2026-12-24T17:38:38.036Z"
     }
-   ],
-   "choices": {
-    "Combo": "Standard"
-   }
+   ]
   },
   {
    "id": "dji-mini-4k-fly-more-combo",
@@ -24882,6 +24960,9 @@
    "spec": "Fly More Combo",
    "barcode": "6941565980311",
    "range": "dji:dji-mini-4k",
+   "choices": {
+    "Combo": "Fly More Combo"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -24943,10 +25024,7 @@
      "url": "https://www.bigcamera.co.th/dji-mini-4k",
      "checkedAt": "2026-12-24T17:38:38.037Z"
     }
-   ],
-   "choices": {
-    "Combo": "Fly More Combo"
-   }
+   ]
   },
   {
    "id": "dji-mini-3-standard-rc-n1",
@@ -24958,6 +25036,10 @@
    "spec": "Standard (RC-N1)",
    "barcode": "6941565949417",
    "range": "dji:dji-mini-3",
+   "choices": {
+    "Combo": "Standard",
+    "Controller": "RC-N1"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -25007,11 +25089,7 @@
      "url": "https://djistore-thailand.com/products/dji-mini-3?variant=46941665526009",
      "checkedAt": "2026-12-24T17:38:38.037Z"
     }
-   ],
-   "choices": {
-    "Combo": "Standard",
-    "Controller": "RC-N1"
-   }
+   ]
   },
   {
    "id": "dji-mini-3-standard-dji-rc",
@@ -25023,6 +25101,10 @@
    "spec": "Standard (DJI RC)",
    "barcode": "6941565949271",
    "range": "dji:dji-mini-3",
+   "choices": {
+    "Combo": "Standard",
+    "Controller": "DJI RC"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -25072,11 +25154,7 @@
      "url": "https://djistore-thailand.com/products/dji-mini-3?variant=46941665558777",
      "checkedAt": "2026-12-24T17:38:38.037Z"
     }
-   ],
-   "choices": {
-    "Combo": "Standard",
-    "Controller": "DJI RC"
-   }
+   ]
   },
   {
    "id": "dji-mini-3-fly-more-combo-dji-rc",
@@ -25088,6 +25166,10 @@
    "spec": "Fly More Combo (DJI RC)",
    "barcode": "6941565949912",
    "range": "dji:dji-mini-3",
+   "choices": {
+    "Combo": "Fly More Combo",
+    "Controller": "DJI RC"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -25149,11 +25231,7 @@
      "url": "https://www.bigcamera.co.th/dji-mini-3",
      "checkedAt": "2026-12-24T17:38:38.037Z"
     }
-   ],
-   "choices": {
-    "Combo": "Fly More Combo",
-    "Controller": "DJI RC"
-   }
+   ]
   },
   {
    "id": "osmo-pocket-4p-vlog-combo-black",
@@ -25389,6 +25467,10 @@
    "spec": "Standard Combo, Pearl White",
    "barcode": "6937224164642",
    "range": "dji:osmo-pocket-4p",
+   "choices": {
+    "Combo": "Standard Combo",
+    "Color": "Pearl White"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -25462,11 +25544,7 @@
      "url": "https://directd.com.my/products/dji-osmo-pocket-4p?variant=69077406023791",
      "checkedAt": "2026-12-24T17:38:38.038Z"
     }
-   ],
-   "choices": {
-    "Combo": "Standard Combo",
-    "Color": "Pearl White"
-   }
+   ]
   },
   {
    "id": "osmo-pocket-4p-vlog-combo-pearl-white",
@@ -25478,6 +25556,10 @@
    "spec": "Vlog Combo, Pearl White",
    "barcode": "6937224172258",
    "range": "dji:osmo-pocket-4p",
+   "choices": {
+    "Combo": "Vlog Combo",
+    "Color": "Pearl White"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -25551,11 +25633,7 @@
      "url": "https://directd.com.my/products/dji-osmo-pocket-4p?variant=69077406056559",
      "checkedAt": "2026-12-24T17:38:38.038Z"
     }
-   ],
-   "choices": {
-    "Combo": "Vlog Combo",
-    "Color": "Pearl White"
-   }
+   ]
   },
   {
    "id": "dji-osmo-pocket-4",
@@ -25750,6 +25828,9 @@
    "spec": "Creator Combo",
    "barcode": "6937224133082",
    "range": "dji:osmo-pocket-4",
+   "choices": {
+    "Combo": "Creator Combo"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -25847,10 +25928,7 @@
      "url": "https://www.bigcamera.co.th/dji-osmo-pocket-4",
      "checkedAt": "2026-12-24T17:38:38.039Z"
     }
-   ],
-   "choices": {
-    "Combo": "Creator Combo"
-   }
+   ]
   },
   {
    "id": "osmo-pocket-3-standard",
@@ -26933,6 +27011,9 @@
    "spec": "Limitless Riding Combo",
    "barcode": "6937224177819",
    "range": "dji:osmo-360-2",
+   "choices": {
+    "Combo": "Limitless Riding Combo"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -26970,10 +27051,7 @@
      "url": "https://djistore-thailand.com/products/osmo-360-2?variant=48869189746937",
      "checkedAt": "2026-12-24T17:38:38.039Z"
     }
-   ],
-   "choices": {
-    "Combo": "Limitless Riding Combo"
-   }
+   ]
   },
   {
    "id": "osmo-360-ii-get-set-combo",
@@ -26985,6 +27063,9 @@
    "spec": "Get Set Combo",
    "barcode": "6937224157729",
    "range": "dji:osmo-360-2",
+   "choices": {
+    "Combo": "Get Set Combo"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -27022,10 +27103,7 @@
      "url": "https://www.bigcamera.co.th/dji-osmo-360-ii",
      "checkedAt": "2026-12-24T17:38:38.039Z"
     }
-   ],
-   "choices": {
-    "Combo": "Get Set Combo"
-   }
+   ]
   },
   {
    "id": "osmo-360-ii-adventure-combo",
@@ -27606,6 +27684,10 @@
    "spec": "On-the-Go Combo (128GB)",
    "barcode": "6937224157705",
    "range": "dji:osmo-nano",
+   "choices": {
+    "Combo": "On-the-Go Combo",
+    "Storage": "128GB"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -27631,11 +27713,7 @@
      "url": "https://store.dji.com/cn/product/osmo-nano-on-the-go-combo?set_region=CN",
      "checkedAt": "2026-12-24T17:38:38.039Z"
     }
-   ],
-   "choices": {
-    "Combo": "On-the-Go Combo",
-    "Storage": "128GB"
-   }
+   ]
   },
   {
    "id": "dji-mic-mini-2-transmitter",
@@ -27647,6 +27725,9 @@
    "spec": "Transmitter",
    "barcode": "6937224139732",
    "range": "dji:dji-mic-mini-2",
+   "choices": {
+    "Combo": "Transmitter"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -27708,10 +27789,7 @@
      "url": "https://www.bigcamera.co.th/dji-mic-mini-2",
      "checkedAt": "2026-12-24T17:38:38.040Z"
     }
-   ],
-   "choices": {
-    "Combo": "Transmitter"
-   }
+   ]
   },
   {
    "id": "dji-mic-mini-2-1-tx-plus-1-rx",
@@ -27723,6 +27801,9 @@
    "spec": "1 TX + 1 RX",
    "barcode": "6937224139787",
    "range": "dji:dji-mic-mini-2",
+   "choices": {
+    "Combo": "1 TX + 1 RX"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -27784,10 +27865,7 @@
      "url": "https://www.bigcamera.co.th/dji-mic-mini-2",
      "checkedAt": "2026-12-24T17:38:38.039Z"
     }
-   ],
-   "choices": {
-    "Combo": "1 TX + 1 RX"
-   }
+   ]
   },
   {
    "id": "dji-mic-mini-2-1-tx-plus-1-mobile-rx-plus-charging-case",
@@ -27799,6 +27877,9 @@
    "spec": "1 TX + 1 Mobile RX + Charging Case",
    "barcode": "6937224139770",
    "range": "dji:dji-mic-mini-2",
+   "choices": {
+    "Combo": "1 TX + 1 Mobile RX + Charging Case"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -27872,10 +27953,7 @@
      "url": "https://www.bigcamera.co.th/dji-mic-mini-2",
      "checkedAt": "2026-12-24T17:38:38.040Z"
     }
-   ],
-   "choices": {
-    "Combo": "1 TX + 1 Mobile RX + Charging Case"
-   }
+   ]
   },
   {
    "id": "dji-mic-mini-2-2-tx-plus-1-mobile-rx-plus-charging-case",
@@ -27887,6 +27965,9 @@
    "spec": "2 TX + 1 Mobile RX + Charging Case",
    "barcode": "6937224141452",
    "range": "dji:dji-mic-mini-2",
+   "choices": {
+    "Combo": "2 TX + 1 Mobile RX + Charging Case"
+   },
    "offers": [
     {
      "key": "jp:DJI Store",
@@ -27960,10 +28041,7 @@
      "url": "https://www.bigcamera.co.th/dji-mic-mini-2",
      "checkedAt": "2026-12-24T17:38:38.040Z"
     }
-   ],
-   "choices": {
-    "Combo": "2 TX + 1 Mobile RX + Charging Case"
-   }
+   ]
   },
   {
    "id": "dji-mic-mini-2",

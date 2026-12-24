@@ -308,9 +308,17 @@ const listed = [
     doran("drone-dji-neo-motion-fly-more-combo", "^DJI Neo Motion Fly More Combo$")]),
 ];
 
+// Vietnam sells these only built to order, and Apple's code doesn't lead to their page.
+const vnAir = (size) => ({
+  page: `buy-mac/macbook-air/${size}-inch-ánh-sao-m5-chip-cpu-10-lõi-gpu-10-lõi-24gb-bộ-nhớ-512gb-dung-lượng-lưu-trữ`,
+  pageTitle: ["MacBookAir", `${size}inch`, "M5", "CPU10", "GPU10"],
+});
+const VN_CUSTOM = { "macbook-air-13-inch-m5-24gb-512gb": vnAir(13), "macbook-air-15-inch-m5-24gb-512gb": vnAir(15) };
+
 // The other standard Macs, found by find-macs.mjs. Skip a Mac that is already listed above.
 const macs = JSON.parse(readFileSync(new URL("./apple-macs.json", import.meta.url), "utf8"))
   .filter((m) => !listed.some((p) => p.name === m.name && p.spec === m.spec))
-  .map(({ base, ...m }) => ({ ...m, brand: "Apple", sources: mac(base) }));
+  .map(({ base, ...m }) => ({ ...m, brand: "Apple", sources: mac(base).map((source) =>
+    (source.country === "vn" && VN_CUSTOM[m.id] ? { ...source, ...VN_CUSTOM[m.id] } : source)) }));
 
 export const products = [...listed, ...macs];

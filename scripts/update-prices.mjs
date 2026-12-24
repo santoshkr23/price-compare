@@ -247,10 +247,10 @@ const readers = {
   },
 
   async apple(source, requiredTitle) {
-    const { text, finalUrl } = await getPage(`https://${APPLE[source.country]}/shop/product/${source.sku}`);
+    const { text, finalUrl } = await getPage(`https://${APPLE[source.country]}/shop/${source.page ? encodeURI(source.page) : `product/${source.sku}`}`);
     const title = text.match(/<title[^>]*>([^<]*)/)?.[1] ?? "";
     const compact = title.replace(/\s/g, "");
-    for (const word of requiredTitle ?? []) {
+    for (const word of [...(requiredTitle ?? []), ...(source.pageTitle ?? [])]) {
       if (!compact.includes(word)) throw new Error(`page title does not say ${word}: "${title}"`);
     }
     // One code can have several prices, like "+att" and "+unlocked". Carrier prices need a phone
@@ -263,6 +263,12 @@ const readers = {
     }
     if (offer) {
       return { price: offer.price, currency: offer.priceCurrency, inStock: stockFrom(offer.availability), url: finalUrl };
+    }
+    // Some countries sell a version only built to order. Apple's page is then for the same version (the
+    // title check above confirms the memory and storage), but its one offer has a build code like "Z1LT+...".
+    const built = jsonLdProducts(text).flatMap((p) => [].concat(p.offers ?? []));
+    if (requiredTitle?.length && built.length === 1 && /^Z[0-9A-Z]{3}\+/.test(built[0].sku ?? "")) {
+      return { price: built[0].price, currency: built[0].priceCurrency, inStock: null, url: finalUrl, code: null, custom: true };
     }
     // Apple China has no JSON-LD offer, but embeds the same part number and price.
     if (source.country === "cn" && new URL(finalUrl).host === "www.apple.com.cn") {
@@ -455,6 +461,8 @@ if (!only || onlyProduct.brand === "DJI") {
   }
 }
 // Look up every product in the shops that publish a full product list.
+// They are different sites, so read them at the same time. Each one still gets its own delay.
+await Promise.allSettled(SHOP_FEEDS.map(readFeed));
 for (const shop of SHOP_FEEDS) {
   let items = null;
   try { ({ items } = await readFeed(shop)); } catch (error) {
@@ -509,8 +517,8 @@ for (const { sources, title, offers: _, ...product } of products) {
       }
       offers.push({
         key, country: source.country, store: source.store, official: source.official,
-        code: result.code ?? source.model ?? (["apple", "shopify"].includes(source.type) ? source.sku : null),
-        price, currency: result.currency, inStock: result.inStock, url: result.url,
+        code: result.custom ? null : result.code ?? source.model ?? (["apple", "shopify"].includes(source.type) ? source.sku : null),
+        price, currency: result.currency, inStock: result.inStock, url: result.url, ...(result.custom && { custom: true }),
         checkedAt: new Date().toISOString(),
       });
       updated += 1;

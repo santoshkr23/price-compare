@@ -312,7 +312,7 @@ function offerRow(offer) {
   const notes = [
     offer.typed ? "Price you entered" : offer.official ? "Official store" : "Retailer", !offer.typed && stock,
     `${offer.typed ? "Added" : "Checked"} ${when(offer.checkedAt)}`,
-    offer.code && `Code ${offer.code}`, offer.manual && "Entered by hand",
+    offer.custom && "Built to order", offer.code && `Code ${offer.code}`, offer.manual && "Entered by hand",
     !isFresh(offer) && "Old price, not used in the comparison",
   ].filter(Boolean);
   return el("li", { class: `offer${isComparable(offer) ? "" : " off"}` },
