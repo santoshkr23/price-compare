@@ -6,6 +6,7 @@ import { familyChoices } from "../scripts/choices.mjs";
 import { comboName, parseDjiShop, parseDjiStore } from "../scripts/dji-ranges.mjs";
 import { objectAt, parseRange, sameGeneration } from "../scripts/apple-ranges.mjs";
 import { toEntries } from "../scripts/find-macs.mjs";
+import { djiKey, feedCode, parseBigCamera, parseFeed, pickItem } from "../scripts/shop-feeds.mjs";
 import { oddPrices } from "../scripts/price-check.mjs";
 import { cheapest, convert, guessHome, homeSaving, isFresh, pickVersion } from "../public/calc.js";
 
@@ -219,4 +220,33 @@ test("collected prices use the right currency, a secure link and no duplicate st
       assert.ok(o.price > 0 && o.url.startsWith("https://"), `${product.id} ${o.key}`);
     }
   }
+});
+
+test("shop lists are matched by exact code, never by name", () => {
+  assert.deepEqual(["MDHE4ZP/A", "mg6l4x/a", "6937224133099_Web", "MGFA4", "2025-iPad-A16-MD4D4ZP/A-BLUE", "8886463688755", null]
+    .map(feedCode), ["MDHE4", "MG6L4", "6937224133099", null, null, null, null]);
+  const variant = (id, sku, price, available, title = "Default Title") => ({ id, sku, price, available, title });
+  const feed = parseFeed([
+    { handle: "a", title: "iPhone 17", variants: [variant(1, "MAAA4X/A", "4000.00", false), variant(2, "MBBB4X/A", "4200.00", true)] },
+    { handle: "b", title: "iPhone 17 (Demo unit)", variants: [variant(3, "MAAA4X/A", "1000.00", true)] },
+    { handle: "c", title: "iPhone 17", variants: [variant(4, "MCCC4X/A", "0.00", true)] }]);
+  // An in-stock color wins over a cheaper one that is sold out. Demo units and zero prices are left out.
+  assert.equal(pickItem(feed, ["MAAA4", "MBBB4"]).variantId, 2);
+  assert.equal(pickItem(feed, ["MAAA4"]).price, 4000);
+  assert.equal(pickItem(feed, ["MCCC4"]), null);
+});
+
+test("shops without DJI barcodes need the exact product and combo name", () => {
+  const variant = (id, title) => ({ id, sku: "own-code", price: "4599.00", available: true, title });
+  const feed = parseFeed([
+    { handle: "m", title: "DJI Mini 5 Pro", variants: [variant(1, "DJI Mini 5 Pro Fly More Combo (DJI RC 2)"),
+      variant(2, "DJI Mini 5 Pro Fly More Combo Plus (DJI RC 2)")] },
+    { handle: "x", title: "DJI Mini 5 Pro Battery", variants: [variant(3, "Default Title")] }], true);
+  assert.equal(pickItem(feed, [djiKey("DJI Mini 5 Pro", "Fly More Combo (DJI RC 2)")]).variantId, 1);
+  assert.equal(feed.size, 2);
+  const page = (options, prices) => `x "jsonConfig":${JSON.stringify({ attributes: { 517: { options } }, optionPrices: prices })},"y"`;
+  const combos = parseBigCamera("DJI Mini 5 Pro", page(
+    [{ label: "DJI Mini 5 Pro Fly More Combo (DJI RC2)", products: ["1"] }, { label: "DJI Mini 5 Pro", products: [] }],
+    { 1: { finalPrice: { amount: 34990 } } }));
+  assert.deepEqual([...combos], [["dji mini 5 pro | fly more combo (dji rc 2)", { price: 34990 }]]);
 });

@@ -7,10 +7,20 @@ const COUNTRIES = {
 const ABROAD = ["jp", "cn", "my", "ae", "th", "vn", "id"];
 // How each home country reads inside a sentence, and at the start of one.
 const PLACE = { in: ["India", "India"], us: ["the US", "The US"] };
-// Shown when there is no price we could check.
+// Shops whose prices we can't read, so visitors can check them. A function gets the search words.
+const shopee = (domain) => ["Shopee", (words) => `https://shopee.${domain}/search?keyword=${words}`];
+const lazada = (domain) => ["Lazada", (words) => `https://www.lazada.${domain}/catalog/?q=${words}`];
 const CHECK_YOURSELF = {
-  id: { Apple: [["iBox", "https://ibox.co.id"], ["Digimap", "https://www.digimap.co.id"]],
-    DJI: [["Eraspace", "https://eraspace.com"]] },
+  th: { Apple: [["BaNANA", "https://www.bnn.in.th/en/p/apple/apple"], ["Studio7", "https://www.studio7thailand.com"],
+    shopee("co.th"), lazada("co.th")],
+  DJI: [["BaNANA", "https://www.bnn.in.th/en"], shopee("co.th"), lazada("co.th")] },
+  my: { Apple: [["DirectD", "https://directd.com.my"], ["Senheng", "https://www.senheng.com.my"],
+    ["Harvey Norman", "https://www.harveynorman.com.my"], shopee("com.my"), lazada("com.my")],
+  DJI: [["All IT Hypermarket", "https://www.allithypermarket.com.my"],
+    shopee("com.my"), lazada("com.my")] },
+  id: { Apple: [["iBox", "https://ibox.co.id"], ["Digimap", "https://www.digimap.co.id"], shopee("co.id"), lazada("co.id")],
+    DJI: [["Eraspace", "https://eraspace.com"], shopee("co.id"), lazada("co.id")] },
+  vn: { Apple: [shopee("vn"), lazada("vn")], DJI: [shopee("vn"), lazada("vn")] },
 };
 
 // The product filters. Apple products are grouped by type.
@@ -277,16 +287,18 @@ function countryCard(product, row, context) {
   const { country, offers, best, result } = row;
   const isBest = country === context.bestCountry;
   const sorted = [...offers].sort((a, b) => Number(isComparable(b)) - Number(isComparable(a)) || a.price - b.price);
-  const links = CHECK_YOURSELF[country]?.[product.brand] ?? [];
+  const words = encodeURIComponent(`${product.name} ${product.option ?? ""}`.replace(/[/,()]/g, " ").replace(/\s+/g, " ").trim());
+  const links = (CHECK_YOURSELF[country]?.[product.brand] ?? [])
+    .map(([name, url]) => link(name, typeof url === "function" ? url(words) : url));
   return el("article", { class: `country${isBest ? " best" : ""}` },
     el("div", { class: "country-head" },
       el("h3", {}, COUNTRIES[country], isBest && el("span", { class: "tag" }, "Lowest price abroad")),
       el("div", { class: "price" }, best ? shown(best.inr) : "Not available"),
       result && best && savingLine(result)),
     sorted.length > 0 && el("ul", { class: "offers" }, ...sorted.map(offerRow)),
-    !best && el("p", { class: "empty" },
-      offers.length ? "No current in-stock price. " : "No price we could verify. ",
-      ...(links.length ? ["Check yourself: ", ...links.map(([name, url]) => link(name, url))] : [])));
+    !best && el("p", { class: "empty" }, offers.length ? "No current in-stock price." : "No price we could verify."),
+    links.length > 0 && el("p", { class: "also" }, "Not compared here, check yourself: ",
+      ...links.flatMap((shop, i) => (i ? [", ", shop] : [shop]))));
 }
 
 function customsNotice(product) {

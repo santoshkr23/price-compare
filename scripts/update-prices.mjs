@@ -10,6 +10,7 @@ import { products as listed } from "./catalog.mjs";
 import { familyChoices } from "./choices.mjs";
 import { oddPrices } from "./price-check.mjs";
 import { DJI_ALIASES, DJI_EXTRAS, DJI_FAMILIES, DJI_SHOPS, comboName, parseDjiShop, parseDjiStore } from "./dji-ranges.mjs";
+import { SHOP_FEEDS, bigCameraPage, djiKey, parseBigCamera, parseFeed, pickItem } from "./shop-feeds.mjs";
 
 const run = promisify(execFile);
 const at = (path) => fileURLToPath(new URL(`../${path}`, import.meta.url));
@@ -114,14 +115,22 @@ const rememberDji = (key, read) => {
   return djiPages.get(key);
 };
 
+// Reads a shop's whole product list, one page at a time.
+async function readProductList(base, maxPages) {
+  const all = [];
+  for (let page = 1; page <= maxPages; page += 1) {
+    const url = `${base}/products.json?limit=250&page=${page}`;
+    const { products: part } = JSON.parse((await getPage(url)).text);
+    cache.delete(url); // these lists are large
+    all.push(...part);
+    if (part.length < 250) return all;
+  }
+  throw new Error(`more than ${maxPages} pages, so the list may be incomplete`);
+}
+
 const readDjiShop = (country) => rememberDji(country, async () => {
   const { base } = DJI_SHOPS[country];
-  const all = [];
-  for (let page = 1; page <= 10; page += 1) {
-    const { products: part } = JSON.parse((await getPage(`${base}/products.json?limit=250&page=${page}`)).text);
-    all.push(...part);
-    if (part.length < 250) break;
-  }
+  const all = await readProductList(base, 10);
   const combos = parseDjiShop(all);
   // The list doesn't give the currency, so check it on one product page.
   const [first] = combos.values();
@@ -155,7 +164,67 @@ const readDjiStore = (country, handle) => rememberDji(`${country}|${handle}`, as
   return combos;
 });
 
+// Reads a shop from shop-feeds.mjs once and remembers it, including an error.
+const feeds = new Map();
+function readFeed({ base, djiNames }) {
+  if (!feeds.has(base)) {
+    feeds.set(base, (async () => {
+      const items = parseFeed(await readProductList(base, 40), djiNames);
+      // The list doesn't give the currency, so check it on one product page.
+      const [first] = items.values();
+      if (!first) throw new Error("no products found, so the shop may have changed");
+      const { product } = JSON.parse((await getPage(`${base}/products/${first[0].handle}.json`)).text);
+      return { items, currency: product.variants[0].price_currency };
+    })());
+  }
+  return feeds.get(base);
+}
+
+// The codes of one product in one country: its barcode, or the first part of its Apple codes.
+async function codesFor(product, country) {
+  if (product.barcode) return [product.barcode];
+  const codes = new Set();
+  for (const source of product.sources.filter((s) => s.country === country)) {
+    if (source.type === "apple") codes.add(source.sku.slice(0, 5));
+    if (source.type !== "range") continue;
+    try {
+      const models = await readRange(country, source.range);
+      if (!sameGeneration(source.range.category, source.key, models, await readRange("us", source.range))) continue;
+      for (const base of models.get(source.key)?.bases ?? []) codes.add(base);
+    } catch { /* Apple's page couldn't be read, which is already logged */ }
+  }
+  return [...codes];
+}
+
+const readBigCamera = (name) => rememberDji(`bigcamera|${name}`, async () => {
+  const url = bigCameraPage(name);
+  let page;
+  try { page = await getPage(url); } catch (error) {
+    if (error.message === "HTTP 404") return new Map(); // not sold there
+    throw error;
+  }
+  cache.delete(url);
+  const currency = page.text.match(/product:price:currency" content="([A-Z]{3})"/)?.[1];
+  const combos = parseBigCamera(name, page.text);
+  for (const combo of combos.values()) Object.assign(combo, { currency, url });
+  return combos;
+});
+
 const readers = {
+  async bigcamera(source) {
+    const combo = (await readBigCamera(source.name)).get(source.key);
+    if (!combo) throw new Error("this combo is no longer on the page");
+    return { ...combo, inStock: null };
+  },
+
+  async feed(source) {
+    const { items, currency } = await readFeed(source.shop);
+    const item = pickItem(items, source.codes);
+    if (!item) throw new Error("this code is no longer in the shop's list");
+    return { price: item.price, currency, inStock: item.inStock, code: item.sku,
+      url: `${source.shop.base}/products/${encodeURIComponent(decodeURIComponent(item.handle))}?variant=${item.variantId}` };
+  },
+
   async dji(source) {
     const combos = source.country in DJI_SHOPS
       ? await readDjiShop(source.country) : await readDjiStore(source.country, source.handle);
@@ -383,6 +452,31 @@ if (!only || onlyProduct.brand === "DJI") {
           name, option: label, spec: label, barcode: ean, range: `dji:${handle}`, sources });
       }
     }
+  }
+}
+// Look up every product in the shops that publish a full product list.
+for (const shop of SHOP_FEEDS) {
+  let items = null;
+  try { ({ items } = await readFeed(shop)); } catch (error) {
+    console.log(`FEED  ${shop.store} | ${error.cause?.code ?? error.message}`);
+  }
+  for (const product of products.filter(wanted)) {
+    const codes = !shop.djiNames ? await codesFor(product, shop.country)
+      : product.brand === "DJI" ? [djiKey(product.name, product.option)] : [];
+    // If the list couldn't be read, or Apple's codes couldn't, try the products it had last time.
+    // The last price is then kept with its original date.
+    const had = previous.has(`${product.id}|${shop.country}:${shop.store}`);
+    if (items && codes.length ? pickItem(items, codes) : had) {
+      product.sources.push({ type: "feed", country: shop.country, store: shop.store, official: false, shop, codes });
+    }
+  }
+}
+for (const product of products.filter((p) => p.brand === "DJI" && wanted(p))) {
+  const key = djiKey(product.name, product.option).toLowerCase();
+  let combos = null;
+  try { combos = await readBigCamera(product.name); } catch { /* logged below, if it had a price before */ }
+  if (combos ? combos.has(key) : previous.has(`${product.id}|th:BIG Camera`)) {
+    product.sources.push({ type: "bigcamera", country: "th", store: "BIG Camera", official: false, name: product.name, key });
   }
 }
 // If a whole range couldn't be read, keep its models. Their old prices drop out after KEEP_DAYS.

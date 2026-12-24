@@ -28,6 +28,9 @@ the update command must be scheduled, and the new `public/data/prices.json` must
   page sells the item, so anything other than "in stock" is marked as not confirmed.
 - Shops that refused automated requests on 30 Nov 2026 and are not used: K's Denki, Bic Camera,
   Sound House, B&H, Adorama, Sweetwater, Carrefour UAE, Sharaf DG, Phong Vu, Advice, imastudent. Use an approved feed instead.
+- The same on 24 Dec 2026: BaNANA, Studio7, Power Buy, Mercular, .life, Harvey Norman Malaysia, TMT and Senheng's
+  product data. Shopee's search page gave no prices without its app code. The site links to some of these
+  under "Not compared here". For live Shopee prices, apply for Shopee's affiliate API.
 - Placeholder prices are left out: a price must be between 40% and 250% of the middle price of the other
   shops (when there are at least two). On 30 Nov 2026, DJI China listed two Mavic 4 Pro combos at 99,999.
 - A price that changes by more than 40% is not accepted until someone checks it.
@@ -49,6 +52,14 @@ then run the updater. It also expires after 72 hours:
 [{ "product": "iphone-17-256", "country": "id", "store": "Shop name", "price": 1, "currency": "IDR",
    "url": "https://example.com/exact-product", "inStock": true, "checkedAt": "2026-11-30T09:00:00+05:30" }]
 ```
+
+## Shops with a full product list
+
+`scripts/shop-feeds.mjs` lists shops that publish all their products with Apple's codes or barcodes: Switch and
+Urban Republic (Malaysia) and iStudio by SPVi (Thailand). Every model is looked up by its exact code, so new models
+need no work. DirectD (Malaysia) and BIG Camera (Thailand) have no DJI barcodes, so their DJI combos must have
+exactly the same full name as ours ("DJI Mini 5 Pro Fly More Combo (DJI RC 2)"). Watches have no code here, so they are not matched. On 24 Dec 2026 Urban Republic showed
+its Apple and DJI items as sold out online, so its prices are shown but never used as the lowest.
 
 ## Apple models
 
