@@ -164,6 +164,11 @@ input[type="checkbox"] { min-height: 0; width: 20px; height: 20px; margin: 0; ac
 .offer .money .meta { display: block; }
 .empty { padding: 0 24px 20px; color: var(--muted); }
 .products .empty { padding: 16px; background: var(--tile); border-radius: 14px; color: var(--ink); }
+.shopee { display: flex; flex-wrap: wrap; gap: 12px 20px; justify-content: space-between; align-items: end; padding: 14px 24px 18px; }
+.shopee > div { flex: 1 1 200px; }
+.shopee .meta { color: var(--muted); font-size: .86rem; }
+.shopee label { display: grid; gap: 4px; font-size: .86rem; color: var(--muted); }
+.shopee input { width: 140px; }
 .also { padding: 0 24px 20px; color: var(--muted); font-size: .86rem; }
 
 footer {

@@ -8,19 +8,20 @@ const ABROAD = ["jp", "cn", "my", "ae", "th", "vn", "id"];
 // How each home country reads inside a sentence, and at the start of one.
 const PLACE = { in: ["India", "India"], us: ["the US", "The US"] };
 // Shops whose prices we can't read, so visitors can check them. A function gets the search words.
-const shopee = (domain) => ["Shopee", (words) => `https://shopee.${domain}/search?keyword=${words}`];
+// Shopee asks for a login, so its prices can't be collected. Visitors can type in the price they see.
+const SHOPEE = { th: ["shopee.co.th", "THB"], my: ["shopee.com.my", "MYR"], vn: ["shopee.vn", "VND"], id: ["shopee.co.id", "IDR"] };
 const lazada = (domain) => ["Lazada", (words) => `https://www.lazada.${domain}/catalog/?q=${words}`];
 const CHECK_YOURSELF = {
   th: { Apple: [["BaNANA", "https://www.bnn.in.th/en/p/apple/apple"], ["Studio7", "https://www.studio7thailand.com"],
-    shopee("co.th"), lazada("co.th")],
-  DJI: [["BaNANA", "https://www.bnn.in.th/en"], shopee("co.th"), lazada("co.th")] },
+    lazada("co.th")],
+  DJI: [["BaNANA", "https://www.bnn.in.th/en"], lazada("co.th")] },
   my: { Apple: [["DirectD", "https://directd.com.my"], ["Senheng", "https://www.senheng.com.my"],
-    ["Harvey Norman", "https://www.harveynorman.com.my"], shopee("com.my"), lazada("com.my")],
+    ["Harvey Norman", "https://www.harveynorman.com.my"], lazada("com.my")],
   DJI: [["All IT Hypermarket", "https://www.allithypermarket.com.my"],
-    shopee("com.my"), lazada("com.my")] },
-  id: { Apple: [["iBox", "https://ibox.co.id"], ["Digimap", "https://www.digimap.co.id"], shopee("co.id"), lazada("co.id")],
-    DJI: [["Eraspace", "https://eraspace.com"], shopee("co.id"), lazada("co.id")] },
-  vn: { Apple: [shopee("vn"), lazada("vn")], DJI: [shopee("vn"), lazada("vn")] },
+    lazada("com.my")] },
+  id: { Apple: [["iBox", "https://ibox.co.id"], ["Digimap", "https://www.digimap.co.id"], lazada("co.id")],
+    DJI: [["Eraspace", "https://eraspace.com"], lazada("co.id")] },
+  vn: { Apple: [lazada("vn")], DJI: [lazada("vn")] },
 };
 
 // The product filters. Apple products are grouped by type.
@@ -87,6 +88,7 @@ const state = {
   countries: new Set([...ABROAD, "in"]),
   cardFee: "", dutyRate: "", otherCosts: "", salesTax: "",
   costsOpen: false,
+  shopee: load("shopee", {}), // "product|country" -> { price, at }, kept in this browser only
 };
 
 function money(amount, currency) {
@@ -105,6 +107,41 @@ const familyOf = (product) => product.family ?? product.id;
 const sizesOf = (product) => state.data.products.filter((p) => familyOf(p) === familyOf(product));
 
 const shown = (inr) => money(convert(inr, "INR", state.currency, state.data.rates), state.currency);
+
+const searchWords = (product) =>
+  encodeURIComponent(`${product.name} ${product.option ?? ""}`.replace(/[/,()]/g, " ").replace(/\s+/g, " ").trim());
+const shopeeUrl = (product, country) => `https://${SHOPEE[country][0]}/search?keyword=${searchWords(product)}`;
+
+// The shop prices, plus any Shopee price this visitor typed in. Like the others, it expires after 72 hours.
+function offersOf(product) {
+  const typed = Object.keys(SHOPEE).flatMap((country) => {
+    const saved = state.shopee[`${product.id}|${country}`];
+    if (!(saved?.price > 0) || Number.isNaN(Date.parse(saved.at))) return [];
+    return [{ country, store: "Shopee", official: false, code: null, price: saved.price, currency: SHOPEE[country][1],
+      inStock: null, url: shopeeUrl(product, country), checkedAt: saved.at, typed: true }];
+  });
+  return [...product.offers, ...typed];
+}
+
+function shopeeRow(product, country) {
+  const key = `${product.id}|${country}`;
+  const [, currency] = SHOPEE[country];
+  const id = `shopee-${country}`;
+  return el("div", { class: "shopee" },
+    el("div", {}, link("Find it on Shopee", shopeeUrl(product, country)),
+      el("div", { class: "meta" }, "Shopee needs a login, so type in the price you see. Check that it's new and the same version.")),
+    el("label", {}, `Shopee price (${currency})`, el("input", {
+      type: "number", min: "0", step: "any", inputMode: "decimal", id, value: state.shopee[key]?.price ?? "", placeholder: "Add price",
+      onchange: (event) => {
+        const price = numberFrom(event.target.value, 0);
+        if (price > 0) state.shopee[key] = { price, at: new Date().toISOString() };
+        else delete state.shopee[key];
+        save("shopee", state.shopee);
+        renderDetail();
+        $(id)?.focus({ preventScroll: true });
+      },
+    })));
+}
 
 function when(iso) {
   return new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })
@@ -273,7 +310,8 @@ function offerRow(offer) {
   const inr = convert(offer.price, offer.currency, "INR", state.data.rates);
   const stock = offer.inStock === true ? "In stock online" : offer.inStock === false ? "Out of stock" : "Stock not confirmed";
   const notes = [
-    offer.official ? "Official store" : "Retailer", stock, `Checked ${when(offer.checkedAt)}`,
+    offer.typed ? "Price you entered" : offer.official ? "Official store" : "Retailer", !offer.typed && stock,
+    `${offer.typed ? "Added" : "Checked"} ${when(offer.checkedAt)}`,
     offer.code && `Code ${offer.code}`, offer.manual && "Entered by hand",
     !isFresh(offer) && "Old price, not used in the comparison",
   ].filter(Boolean);
@@ -287,7 +325,7 @@ function countryCard(product, row, context) {
   const { country, offers, best, result } = row;
   const isBest = country === context.bestCountry;
   const sorted = [...offers].sort((a, b) => Number(isComparable(b)) - Number(isComparable(a)) || a.price - b.price);
-  const words = encodeURIComponent(`${product.name} ${product.option ?? ""}`.replace(/[/,()]/g, " ").replace(/\s+/g, " ").trim());
+  const words = searchWords(product);
   const links = (CHECK_YOURSELF[country]?.[product.brand] ?? [])
     .map(([name, url]) => link(name, typeof url === "function" ? url(words) : url));
   return el("article", { class: `country${isBest ? " best" : ""}` },
@@ -297,6 +335,7 @@ function countryCard(product, row, context) {
       result && best && savingLine(result)),
     sorted.length > 0 && el("ul", { class: "offers" }, ...sorted.map(offerRow)),
     !best && el("p", { class: "empty" }, offers.length ? "No current in-stock price." : "No price we could verify."),
+    SHOPEE[country] && shopeeRow(product, country),
     links.length > 0 && el("p", { class: "also" }, "Not compared here, check yourself: ",
       ...links.flatMap((shop, i) => (i ? [", ", shop] : [shop]))));
 }
@@ -450,7 +489,8 @@ function bandHead(title, text) {
 
 function compare(product) {
   const { rates } = state.data;
-  const homeOffers = product.offers.filter((o) => o.country === state.home);
+  const all = offersOf(product);
+  const homeOffers = all.filter((o) => o.country === state.home);
   const homeBest = cheapest(homeOffers, rates);
   const costs = {
     cardFee: numberFrom(state.cardFee, 0, 100),
@@ -459,7 +499,7 @@ function compare(product) {
     salesTax: numberFrom(state.salesTax, null, 30),
   };
   const rows = abroad().filter((c) => state.countries.has(c)).map((country) => {
-    const offers = product.offers.filter((o) => o.country === country);
+    const offers = all.filter((o) => o.country === country);
     const best = cheapest(offers, rates);
     const result = hasHome()
       ? homeSaving({ home: state.home, brand: product.brand, category: product.category,

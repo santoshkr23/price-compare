@@ -31,6 +31,7 @@ the update command must be scheduled, and the new `public/data/prices.json` must
 - The same on 24 Dec 2026: BaNANA, Studio7, Power Buy, Mercular, .life, Harvey Norman Malaysia, TMT and Senheng's
   product data. Shopee's search page gave no prices without its app code. The site links to some of these
   under "Not compared here". For live Shopee prices, apply for Shopee's affiliate API.
+  Until then, visitors can type in the Shopee price they see. It stays in their browser and expires after 72 hours.
 - Placeholder prices are left out: a price must be between 40% and 250% of the middle price of the other
   shops (when there are at least two). On 30 Nov 2026, DJI China listed two Mavic 4 Pro combos at 99,999.
 - A price that changes by more than 40% is not accepted until someone checks it.
